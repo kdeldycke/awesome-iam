@@ -309,6 +309,7 @@ IAM 的基础：用户、组、角色和权限的定义和生命周期。
 [JSON 网络令牌](https://en.wikipedia.org/wiki/JSON_Web_Token) 是不记名的令牌。
 
 - [JSON Web Token 简介](https://jwt.io/introduction/) - 通过本文快速了解 JWT。
+- [JWT Secret Key Generator](https://jwtsecretkeygenerator.org/) - Free, browser-only generator for HS256/HS384/HS512 HMAC signing secrets; shows the RFC 7518 section 3.2 minimum length in bytes next to Hex/Base64/Base64URL output from the same CSPRNG bytes. No signup, keys never leave the browser.
 
 - [了解如何使用 JWT 进行身份验证](https://github.com/dwyl/learn-json-web-tokens) - 了解如何使用 JWT 来保护您的 Web 应用程序。
 
