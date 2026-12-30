@@ -288,6 +288,8 @@ IAM 的基础：用户、组、角色和权限的定义和生命周期。
 
 - [OpenSK](https://github.com/google/OpenSK) - 🆓 用 Rust 编写的安全密钥的开源实现，支持 FIDO U2F 和 FIDO2 标准。
 
+- [RS-Key](https://github.com/RS-Key/RS-Key) - 🆓 用 Rust 编写的固件，可将 Raspberry Pi RP2350 开发板变成支持 FIDO2、OpenPGP、PIV 和 OATH 的安全密钥。支持后量子 Passkey（ML-DSA），并提供模拟器，无需硬件即可测试。实验性项目，未经独立审计。
+
 - [YubiKey 指南](https://github.com/drduh/YubiKey-Guide) - 使用 YubiKey 作为存储 GPG 加密、签名和身份验证密钥的智能卡的指南，它也可以用于 SSH。 本文档中的许多原则适用于其他智能卡设备。
 
 ### 公钥基础设施

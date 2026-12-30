@@ -288,6 +288,8 @@ Part of the [FIDO2 project](https://en.wikipedia.org/wiki/FIDO_Alliance#FIDO2), 
 
 - [OpenSK](https://github.com/google/OpenSK) - 🆓 Open-source implementation for security keys written in Rust that supports both FIDO U2F and FIDO2 standards.
 
+- [RS-Key](https://github.com/RS-Key/RS-Key) - 🆓 Rust firmware that turns a Raspberry Pi RP2350 board into a security key for FIDO2, OpenPGP, PIV and OATH. Supports post-quantum passkeys (ML-DSA), with an emulator to test them without hardware. Experimental, with no independent audit.
+
 - [YubiKey Guide](https://github.com/drduh/YubiKey-Guide) - Guide to using YubiKey as a SmartCard for storing GPG encryption, signing and authentication keys, which can also be used for SSH. Many of the principles in this document are applicable to other smart card devices.
 
 ### Public-Key Infrastructure (PKI)
