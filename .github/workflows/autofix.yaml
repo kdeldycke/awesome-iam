@@ -13,13 +13,13 @@ permissions: {}
 jobs:
 
   autofix:
-    uses: kdeldycke/repomatic/.github/workflows/autofix.yaml@fbb99a04648e6137634a56d25711d15741248acc # v8.6.0
+    uses: kdeldycke/repomatic/.github/workflows/autofix.yaml@92761facbd308f8e32dbbe00244c44c207d4566d # v9.0.0
     permissions:
       actions: write
       contents: write
       issues: write
       pull-requests: write
-      security-events: read
+      vulnerability-alerts: read
     secrets:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
