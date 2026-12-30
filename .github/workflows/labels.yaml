@@ -21,7 +21,8 @@ permissions: {}
 jobs:
 
   labels:
-    uses: kdeldycke/repomatic/.github/workflows/labels.yaml@fbb99a04648e6137634a56d25711d15741248acc # v8.6.0
+    uses: kdeldycke/repomatic/.github/workflows/labels.yaml@92761facbd308f8e32dbbe00244c44c207d4566d # v9.0.0
+    cache-mode: read
     permissions:
       contents: read
       issues: write

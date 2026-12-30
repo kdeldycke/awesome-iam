@@ -30,7 +30,7 @@
 
 列表必须通过 [官方 Awesome List 的检查器](https://github.com/sindresorhus/awesome-lint)。
 
-这里不需要额外的工作，因为它已经 [通过 GitHub actions 集成](https://github.com/kdeldycke/awesome-iam/tree/main/.github/workflows)。
+它在仓库的 [GitHub Actions 工作流](https://github.com/kdeldycke/awesome-iam/tree/main/.github/workflows)中运行。
 
 您仍然可以通过本地运行检查器来预测问题：
 
@@ -122,7 +122,7 @@ $ npx awesome-lint
 
   - 您可以跳过原始列表中的一些项目并重新编号。
 
-  - 但是您不应该重新排序它们。
+  - 保持项目的原始顺序。
 
 - 描述中允许额外的链接。这必须限制在一些罕见情况下。比如指向更大的概念、首字母缩略词定义或参考资料（书籍、传记等）。
 

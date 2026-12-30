@@ -18,6 +18,24 @@ name: 📚 Docs
       - readme.md
       - uv.lock
       - "**/*.py"
+  pull_request:
+    branches-ignore:
+      - major-version-increment
+      - minor-version-increment
+      - prepare-release
+    paths:
+      - ".github/*.md"
+      - .github/workflows/docs.yaml
+      - AGENTS.md
+      - changelog.md
+      - citation.cff
+      - "docs/**"
+      - license
+      - pyproject.toml
+      - "readme.*.md"
+      - readme.md
+      - uv.lock
+      - "**/*.py"
   schedule:
     - cron: "43 6 15 * *"
 
@@ -26,7 +44,7 @@ permissions: {}
 jobs:
 
   docs:
-    uses: kdeldycke/repomatic/.github/workflows/docs.yaml@fbb99a04648e6137634a56d25711d15741248acc # v8.6.0
+    uses: kdeldycke/repomatic/.github/workflows/docs.yaml@92761facbd308f8e32dbbe00244c44c207d4566d # v9.0.0
     permissions:
       contents: read
       id-token: write
